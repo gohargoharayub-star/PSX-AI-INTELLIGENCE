@@ -2,7 +2,7 @@
   "status": "data_not_configured",
   "message": "Authorized OHLCV CSV source not configured.",
   "session_date": null,
-  "generated_at_utc": "2026-12-10T13:16:50.828855+00:00",
+  "generated_at_utc": "2026-12-11T13:02:12.419227+00:00",
   "symbols_with_valid_history": 0,
   "signals": []
 }
